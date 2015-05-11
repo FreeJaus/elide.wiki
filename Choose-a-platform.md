@@ -2,6 +2,8 @@
 
 # CPU
 
+ + [OLinuXino](https://www.olimex.com/Products/OLinuXino/open-source-hardware)
+
 # GPU
 
 # FPGA
