@@ -3,6 +3,7 @@
  + [OpenCores.org/Projects](http://opencores.org/projects)
  + [freerangefactory.org/cores](http://www.freerangefactory.org/cores/)
  + [Open Hardware Repository](http://www.ohwr.org/)
+ + [VHDL VGA Pong](http://www.digital-circuitry.com/VHDL_VGA_PONG.htm)
 
 # Python
 
