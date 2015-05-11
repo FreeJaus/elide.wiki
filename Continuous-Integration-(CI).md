@@ -6,6 +6,6 @@
  + GHDL/ModelSim/Isim
  + VPS
  + Farm
- + User privileges
+ + User privileges (SSH)
  + Monitorization and analysis
  + Forms
