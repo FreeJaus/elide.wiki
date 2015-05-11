@@ -4,6 +4,11 @@
 
 # C/C++
 
+# Cx
+
+ + [cx-lang.org](http://cx-lang.org/)
+ + [Cx Documentation](http://cx-lang.org/documentation/)
+
 # Java
 
 # OpenCL
