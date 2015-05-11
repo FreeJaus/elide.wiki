@@ -35,3 +35,5 @@
   + [VHDL for FPGA Design](http://en.wikibooks.org/wiki/VHDL_for_FPGA_Design)
   + [Programmable Logic](http://en.wikibooks.org/wiki/Programmable_Logic)
  + [VHDL coding tips and tricks](http://vhdlguru.blogspot.com/)
+ + [VHDL Tutorial: Learn by Example](http://esd.cs.ucr.edu/labs/tutorial/)
+ + [Doulos: The Designer's Guide to VHDL](https://www.doulos.com/knowhow/vhdl_designers_guide/)
