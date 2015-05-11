@@ -8,8 +8,12 @@
 
 # OpenCL
 
+# Perl
+
 # Python
 
 # Ruby
+
+# TCL
 
 # VHDL
