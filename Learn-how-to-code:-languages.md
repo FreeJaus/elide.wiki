@@ -47,3 +47,4 @@
  + [VHDL coding tips and tricks](http://vhdlguru.blogspot.com/)
  + [VHDL Tutorial: Learn by Example](http://esd.cs.ucr.edu/labs/tutorial/)
  + [Doulos: The Designer's Guide to VHDL](https://www.doulos.com/knowhow/vhdl_designers_guide/)
+ + [digital-circuitry.com](http://www.digital-circuitry.com/MyLAB_VHDL.htm)
