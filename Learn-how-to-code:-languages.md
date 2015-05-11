@@ -1,6 +1,3 @@
- + [The Scientist and Engineer's Guide to
-Digital Signal Processing](http://www.dspguide.com/pdfbook.htm)
-
 # ASM
 
 # Arduino
