@@ -25,6 +25,11 @@
 
 # TCL
 
+# THDL++
+
++ [THDL++ tutorial](http://visualhdl.sysprogs.org/tutorial/)
++ [THDL++ Reference](http://visualhdl.sysprogs.org/reference/)
+
 # VHDL
 
  + [freerangefactory.org](http://www.freerangefactory.org/site/pmwiki.php/Main/Books):
