@@ -3,3 +3,7 @@
 </p>
 
 + [7 Tips to Speed Up Eclipse](http://www.nicolasbize.com/blog/7-tips-to-speed-up-eclipse/)
+
+# Generators
+
+ + [FloPoCo: circuits computing just right](http://flopoco.gforge.inria.fr/) | _FloPoCo is a generator of arithmetic cores (Floating-Point Cores, but not only) for FPGAs (but not only). The first motto of FloPoCo is that arithmetic on FPGAs should not mimick processor arithmetic. By designing radically new operators, one may obtain more accurate results with less hardware in less time. This thesis was first detailed in [this](https://hal.inria.fr/ensl-00174627/document) document. The second motto of FloPoCo is to enable computing just right._
