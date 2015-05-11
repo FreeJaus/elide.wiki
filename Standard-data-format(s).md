@@ -4,6 +4,8 @@
 
 ### Smart block diagrams
 
+## Bus view (system integration)
+
 ## FSM diagrams
 
 ## Class diagrams
