@@ -4,6 +4,10 @@
 
 + [7 Tips to Speed Up Eclipse](http://www.nicolasbize.com/blog/7-tips-to-speed-up-eclipse/)
 
+# Available tools 
+
+ + [Veditor plugin for Eclipse](http://sourceforge.net/projects/veditor/)
+
 # Desired features
 
  + In the text editor, right-button menu to instantiate a component from the libraries.
