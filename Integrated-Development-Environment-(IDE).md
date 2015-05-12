@@ -8,7 +8,7 @@
 
  + [Veditor plugin for Eclipse](http://sourceforge.net/projects/veditor/)
  + [VHDL-Tools at University of Hamburg](https://tams.informatik.uni-hamburg.de/vhdl/index.php?content=07-tools)
- + [Parser by gburdell](https://github.com/gburdell/parser) derived from [](http://sourceforge.net/projects/v2kparse/) and built on [ANTLR](http://www.antlr.org/)
+ + [Parser by gburdell](https://github.com/gburdell/parser) derived from [v2kparse](http://sourceforge.net/projects/v2kparse/) and built on [ANTLR](http://www.antlr.org/)
  + [Sigasi: recovering VHDL parser](http://www.sigasi.com/content/recovering-vhdl-parser-0)
  + [IVI](http://ivi.sourceforge.net/)
 
