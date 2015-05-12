@@ -6,7 +6,7 @@
 
  + [VisualHDL](http://visualhdl.sysprogs.org/) uses [THDL++](http://visualhdl.sysprogs.org/thdlpp/) | SVN LGPL
  + [ngDesign](https://www.synflow.com/download) uses [Cx](http://cx-lang.org/) | [GitHub](https://github.com/synflow/ngDesign) EPL & BSD
- + [Signs](http://sourceforge.net/projects/signs/) uses VHDL | BSD
+ + [Signs](http://signs.sourceforge.net/) uses VHDL | BSD
  + [Sigasi Premium Doc](http://www.sigasi.com/sigasi-premium-doc) uses VHDL | Closed
  + [RTLvision](http://www.concept.de/RTLvision.html) uses VHDL, Verilog and SystemVerilog | Closed
  + [HDL Designer](http://s3.mentor.com/public_documents/datasheet/products/fpga/hdl_design/hdl_designer_series/hds_datasheet.pdf) uses VHDL, Verilog and SystemVerilog | Closed
