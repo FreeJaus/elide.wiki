@@ -4,6 +4,10 @@
 
 # C/C++
 
+# Clash
+
+ + [clash-lang.org](http://www.clash-lang.org/)
+
 # Cx
 
  + [cx-lang.org](http://cx-lang.org/)
