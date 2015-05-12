@@ -14,6 +14,7 @@
  + [ISE Schematic Design](http://www.xilinx.com/itp/xilinx10/isehelp/ise_c_schematic_overview.htm) | Closed
  + [Simulink](http://mathworks.com/products/simulink/) and [System Generator](http://mathworks.com/solutions/fpga-design/simulink-with-xilinx-system-generator-for-dsp.html)| Closed
  + [Labview](http://www.ni.com/fpga/) | Closed
+ + [DVT Eclipse IDE](http://www.dvteclipse.com/) | Closed
  + [VHDLVisualizer](http://www2.fiit.stuba.sk/~macko/VHDLVisualizer/) | Academia
 
 ### Not meant for HDL
