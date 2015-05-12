@@ -8,6 +8,7 @@
  + [ngDesign](https://www.synflow.com/download) uses [Cx](http://cx-lang.org/) | [GitHub](https://github.com/synflow/ngDesign) EPL & BSD
  + [Signs](http://signs.sourceforge.net/) uses VHDL | BSD
  + [Sigasi Premium Doc](http://www.sigasi.com/sigasi-premium-doc) uses VHDL | Closed
+ + [Simplifide](https://marketplace.eclipse.org/content/simplifide) | EPL
  + [RTLvision](http://www.concept.de/RTLvision.html) uses VHDL, Verilog and SystemVerilog | Closed
  + [HDL Designer](http://s3.mentor.com/public_documents/datasheet/products/fpga/hdl_design/hdl_designer_series/hds_datasheet.pdf) uses VHDL, Verilog and SystemVerilog | Closed
  + [Active-HDL Block Diagram Editor](https://www.aldec.com/en/support/resources/multimedia/presentations/1487) | Closed
