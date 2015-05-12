@@ -7,6 +7,7 @@
 # Available tools 
 
  + [Veditor plugin for Eclipse](http://sourceforge.net/projects/veditor/)
+ + [VHDL-Tools at University of Hamburg](https://tams.informatik.uni-hamburg.de/vhdl/index.php?content=07-tools)
 
 # Desired features
 
