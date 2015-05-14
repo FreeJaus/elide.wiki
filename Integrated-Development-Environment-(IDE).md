@@ -11,6 +11,7 @@
  + [Parser by gburdell](https://github.com/gburdell/parser) derived from [v2kparse](http://sourceforge.net/projects/v2kparse/) and built on [ANTLR](http://www.antlr.org/)
  + [Sigasi: recovering VHDL parser](http://www.sigasi.com/content/recovering-vhdl-parser-0)
  + [IVI](http://ivi.sourceforge.net/)
+ + [Verific's Parser Platform](http://www.verific.com/products.html)
 
 # Desired features
 
