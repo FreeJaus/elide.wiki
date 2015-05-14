@@ -11,5 +11,7 @@
  + [gource](https://github.com/acaudwell/Gource), is an OpenGL-based 3D visualisation tool.
   + `gource --key 1024x768 --seconds-per-day .5 --auto-skip-seconds .2 --font-colour 000000 --hide filenames --hash-seed 69 path-to-repo`
  + [git_stats](https://github.com/tomgi/git_stats) is a statistics generator that uses Ruby and outputs dynamic HTML.
- + GitStats, a statistics generator at [GitHub](https://github.com/hoxu/gitstats) and [SourceForge](http://gitstats.sourceforge.net/), uses Python, JavaScript, Perl and CSS, and outputs static HTML.
+ + [git-cal](https://github.com/k4rthik/git-cal), a github like contributions calendar on terminal written in Perl.
  + [git-stats](https://github.com/IonicaBizau/git-stats) uses JavaScript and outputs a GitHub-like contributions calendar, but locally.
+ + GitStats, a statistics generator at [GitHub](https://github.com/hoxu/gitstats) and [SourceForge](http://gitstats.sourceforge.net/), uses Python, JavaScript, Perl and CSS, and outputs static HTML.
+ + [gitstat](http://sourceforge.net/projects/gitstat/) is a static HTML-based statistics and monitoring system.
