@@ -1,4 +1,4 @@
- + [How FPGAs work, and why you'll buy one](http://yosefk.com/blog/how-fpgas-work-and-why-youll-buy-one.html)
+ + [How FPGAs work, and why you'll buy one](http://yosefk.com/blog/how-fpgas-work-and-why-youll-buy-one.html) | [Comments](https://news.ycombinator.com/item?id=9388751)
 
 # uC
 
