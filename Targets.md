@@ -1,3 +1,5 @@
+ + [How FPGAs work, and why you'll buy one](http://yosefk.com/blog/how-fpgas-work-and-why-youll-buy-one.html)
+
 # uC
 
 # CPU
