@@ -15,6 +15,10 @@
 
 # Java
 
+# Lucid
+
+ + [Mojo, embeddedmicro.com](https://embeddedmicro.com/)
+
 # OpenCL
 
 # Perl
