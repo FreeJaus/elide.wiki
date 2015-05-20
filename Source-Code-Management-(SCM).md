@@ -22,9 +22,9 @@
 
     [merge]
     	tool = winmerge
-    [mergetool]
-    	cmd = "'C:/Program Files (x86)/WinMerge/WinMergeU.exe'" "$MERGED" "$REMOTE"
+    [mergetool "winmerge"]
+    	cmd = "'C:/Program Files (x86)/WinMerge/WinMergeU.exe'" -u -e "$LOCAL" "$REMOTE" "$MERGED"
     [diff]
     	tool = winmerge
     [difftool "winmerge"]
-    	cmd = "'C:/Program Files (x86)/WinMerge/WinMergeU.exe'" -e "$LOCAL" "$REMOTE"
+    	cmd = "'C:/Program Files (x86)/WinMerge/WinMergeU.exe'" -u -e "$LOCAL" "$REMOTE"
