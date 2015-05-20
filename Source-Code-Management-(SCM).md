@@ -2,6 +2,8 @@
 <a href="http://git-scm.com/"><img src="http://git-scm.com/images/logo@2x.png" width="350"/></a>
 </p>
 
+[GitExtensions](https://github.com/gitextensions/gitextensions)
+
 # Analysis
 
 [Mapping authors](http://git-scm.com/docs/git-shortlog)
@@ -15,3 +17,14 @@
  + [git-stats](https://github.com/IonicaBizau/git-stats) uses JavaScript and outputs a GitHub-like contributions calendar, but locally.
  + GitStats, a statistics generator at [GitHub](https://github.com/hoxu/gitstats) and [SourceForge](http://gitstats.sourceforge.net/), uses Python, JavaScript, Perl and CSS, and outputs static HTML.
  + [gitstat](http://sourceforge.net/projects/gitstat/) is a static HTML-based statistics and monitoring system.
+
+# Merge
+
+    [merge]
+    	tool = winmerge
+    [mergetool]
+    	cmd = "'C:/Program Files (x86)/WinMerge/WinMergeU.exe'" "$MERGED" "$REMOTE"
+    [diff]
+    	tool = winmerge
+    [difftool "winmerge"]
+    	cmd = "'C:/Program Files (x86)/WinMerge/WinMergeU.exe'" -e "$LOCAL" "$REMOTE"
