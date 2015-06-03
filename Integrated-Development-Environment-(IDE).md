@@ -13,6 +13,9 @@
  + [Sigasi: recovering VHDL parser](http://www.sigasi.com/content/recovering-vhdl-parser-0)
  + [IVI](http://ivi.sourceforge.net/)
  + [Verific's Parser Platform](http://www.verific.com/products.html)
+ + [FPGALibre](http://fpgalibre.sourceforge.net/ingles.html)
+ + [FPGACentral](http://www.fpgacentral.com/)
+ + [Torc](http://torc-isi.sourceforge.net/index.php)
 
 # Desired features
 
