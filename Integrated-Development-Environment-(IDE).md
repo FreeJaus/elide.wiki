@@ -16,6 +16,7 @@
  + [FPGALibre](http://fpgalibre.sourceforge.net/ingles.html)
  + [FPGACentral](http://www.fpgacentral.com/)
  + [Torc](http://torc-isi.sourceforge.net/index.php)
+ + [How to Build an Open Source FPGA Toolchain](http://lekernel.net/fpga_toolchain_talk.pdf)
 
 # Desired features
 
