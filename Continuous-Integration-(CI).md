@@ -11,4 +11,4 @@
  + Forms
 
 + [Docker](https://circleci.com/docs/docker)
-+ [Gitlab](https://github.com/gitlabhq/gitlabhq) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
++ [Gitlab](https://github.com/gitlabhq/gitlabhq) & [Gitlab CI](https://about.gitlab.com/gitlab-ci/) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
