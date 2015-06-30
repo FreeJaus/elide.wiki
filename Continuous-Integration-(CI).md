@@ -9,3 +9,6 @@
  + User privileges (SSH)
  + Monitorization and analysis
  + Forms
+
++ [Docker](https://circleci.com/docs/docker)
++ [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
