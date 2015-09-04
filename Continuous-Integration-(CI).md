@@ -12,3 +12,20 @@
 
 + [Docker](https://circleci.com/docs/docker)
 + [Gitlab](https://github.com/gitlabhq/gitlabhq) & [Gitlab CI](https://about.gitlab.com/gitlab-ci/) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
+
+```
+$ ls -al ~/.ssh
+$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+  Enter file in which to save the key (/Users/you/.ssh/id_rsa): [Press enter]
+  Enter passphrase (empty for no passphrase): [Type a passphrase]
+  Enter same passphrase again: [Type passphrase again]
+$ ssh-copy-id [-i [identity_file]] [user@]machine 
+```
+```
+$ ssh [user@]machine
+$ sudo nano /etc/ssh/ssh_config
+```
+
++ [GitHub Help: Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
++ [Wikipedia: ssh-agent](https://en.wikipedia.org/wiki/Ssh-agent)
++ [linux.die.net: ssh-copy-id](http://linux.die.net/man/1/ssh-copy-id)
