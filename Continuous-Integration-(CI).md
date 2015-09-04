@@ -10,8 +10,9 @@
  + Monitorization and analysis
  + Forms
 
-+ [Docker](https://circleci.com/docs/docker)
++ [Docker](https://www.docker.com/)
 + [Gitlab](https://github.com/gitlabhq/gitlabhq) & [Gitlab CI](https://about.gitlab.com/gitlab-ci/) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
++ [Running GUI Apps with Docker](http://fabiorehm.com/blog/2014/09/11/running-gui-apps-with-docker/)
 
 ```
 $ ls -al ~/.ssh
