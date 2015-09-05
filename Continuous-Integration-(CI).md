@@ -6,13 +6,15 @@
  + GHDL/ModelSim/Isim
  + VPS
  + Farm
- + User privileges (SSH)
  + Monitorization and analysis
  + Forms
 
-+ [Docker](https://www.docker.com/)
-+ [Gitlab](https://github.com/gitlabhq/gitlabhq) & [Gitlab CI](https://about.gitlab.com/gitlab-ci/) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
-+ [Running GUI Apps with Docker](http://fabiorehm.com/blog/2014/09/11/running-gui-apps-with-docker/)
+ + [Gitlab](https://github.com/gitlabhq/gitlabhq) & [Gitlab CI](https://about.gitlab.com/gitlab-ci/) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
+
+ + [Docker](https://www.docker.com/)
+ + [Running GUI Apps with Docker](http://fabiorehm.com/blog/2014/09/11/running-gui-apps-with-docker/)
+ + [dockviz](https://github.com/justone/dockviz)
+ + [boot2docker.io](http://boot2docker.io/)
 
 ```
 $ ls -al ~/.ssh
