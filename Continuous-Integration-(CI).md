@@ -16,6 +16,8 @@
  + [dockviz](https://github.com/justone/dockviz)
  + [boot2docker.io](http://boot2docker.io/) <- DEPRECATED in favor of [Docker Toolbox](https://www.docker.com/toolbox)
  + [shipyard](https://github.com/shipyard/shipyard) | [Orchestrating a cluster of Docker servers with Shipyard](http://www.ovh.com/us/es/g1762.orchestrating_a_cluster_of_docker_servers_with_shipyard)
+ + [Kubernetes](https://github.com/kubernetes/kubernetes)
+ + [DockerUI](https://github.com/crosbymichael/dockerui)
 
 ```
 $ ls -al ~/.ssh
