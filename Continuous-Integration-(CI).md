@@ -14,7 +14,8 @@
  + [Docker](https://www.docker.com/)
  + [Running GUI Apps with Docker](http://fabiorehm.com/blog/2014/09/11/running-gui-apps-with-docker/)
  + [dockviz](https://github.com/justone/dockviz)
- + [boot2docker.io](http://boot2docker.io/)
+ + [boot2docker.io](http://boot2docker.io/) <- DEPRECATED in favor of [Docker Toolbox](https://www.docker.com/toolbox)
+ + [shipyard](https://github.com/shipyard/shipyard) | [Orchestrating a cluster of Docker servers with Shipyard](http://www.ovh.com/us/es/g1762.orchestrating_a_cluster_of_docker_servers_with_shipyard)
 
 ```
 $ ls -al ~/.ssh
