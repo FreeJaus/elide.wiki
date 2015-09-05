@@ -11,6 +11,8 @@
 
  + [Gitlab](https://github.com/gitlabhq/gitlabhq) & [Gitlab CI](https://about.gitlab.com/gitlab-ci/) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
 
+# Docker
+
  + [Docker](https://www.docker.com/)
  + [Running GUI Apps with Docker](http://fabiorehm.com/blog/2014/09/11/running-gui-apps-with-docker/)
  + [dockviz](https://github.com/justone/dockviz)
@@ -18,6 +20,11 @@
  + [shipyard](https://github.com/shipyard/shipyard) | [Orchestrating a cluster of Docker servers with Shipyard](http://www.ovh.com/us/es/g1762.orchestrating_a_cluster_of_docker_servers_with_shipyard)
  + [Kubernetes](https://github.com/kubernetes/kubernetes)
  + [DockerUI](https://github.com/crosbymichael/dockerui)
+
+ + [Sandboxing proprietary applications with Docker](http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html)
+ + [docker-xilinx](https://github.com/mithro/docker-xilinx) | [Installing Xilinx ISE inside a docker container](http://www.jann.cc/2014/09/08/installing_xilinx_ise_inside_a_docker_container.html)
+
+# SSH
 
 ```
 $ ls -al ~/.ssh
