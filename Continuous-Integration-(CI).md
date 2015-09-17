@@ -10,6 +10,8 @@
  + Forms
 
  + [Gitlab](https://github.com/gitlabhq/gitlabhq) & [Gitlab CI](https://about.gitlab.com/gitlab-ci/) & [GitLab-Jenkins integration](http://doc.gitlab.com/ee/integration/jenkins.html)
+ + [extensions.gnome-org: jenkins indicator](https://extensions.gnome.org/extension/399/jenkins-ci-server-indicator/)
+ + https://www.youtube.com/watch?v=Q1l-WoJ7I7M
 
 # Docker
 
