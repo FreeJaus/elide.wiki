@@ -40,6 +40,8 @@ $ ssh-copy-id [-i [identity_file]] [user@]machine
 $ cat <your_key >~/.ssh/authorized_keys
   # To append to the end of authorized_keys
 $ cat <your_key >>~/.ssh/authorized_keys
+  # To change the passphrase
+$ ssh-keygen -f <priv.key> -p
 ```
 ```
 $ ssh [user@]machine
