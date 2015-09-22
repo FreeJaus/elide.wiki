@@ -35,10 +35,15 @@ $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
   Enter passphrase (empty for no passphrase): [Type a passphrase]
   Enter same passphrase again: [Type passphrase again]
 $ ssh-copy-id [-i [identity_file]] [user@]machine 
+
+  # To overwrite authorized_keys
+$ cat <your_key >~/.ssh/authorized_keys
+  # To append to the end of authorized_keys
+$ cat <your_key >>~/.ssh/authorized_keys
 ```
 ```
 $ ssh [user@]machine
-$ sudo nano /etc/ssh/ssh_config
+$ sudo nano /etc/ssh/sshd_config
 ```
 
 + [GitHub Help: Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
