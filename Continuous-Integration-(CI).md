@@ -25,29 +25,3 @@
 
  + [Sandboxing proprietary applications with Docker](http://www.jann.cc/2014/09/06/sandboxing_proprietary_applications_with_docker.html)
  + [docker-xilinx](https://github.com/mithro/docker-xilinx) | [Installing Xilinx ISE inside a docker container](http://www.jann.cc/2014/09/08/installing_xilinx_ise_inside_a_docker_container.html)
-
-# SSH
-
-```
-$ ls -al ~/.ssh
-$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-  Enter file in which to save the key (/Users/you/.ssh/id_rsa): [Press enter]
-  Enter passphrase (empty for no passphrase): [Type a passphrase]
-  Enter same passphrase again: [Type passphrase again]
-$ ssh-copy-id [-i [identity_file]] [user@]machine 
-
-  # To overwrite authorized_keys
-$ cat <your_key >~/.ssh/authorized_keys
-  # To append to the end of authorized_keys
-$ cat <your_key >>~/.ssh/authorized_keys
-  # To change the passphrase
-$ ssh-keygen -f <priv.key> -p
-```
-```
-$ ssh [user@]machine
-$ sudo nano /etc/ssh/sshd_config
-```
-
-+ [GitHub Help: Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
-+ [Wikipedia: ssh-agent](https://en.wikipedia.org/wiki/Ssh-agent)
-+ [linux.die.net: ssh-copy-id](http://linux.die.net/man/1/ssh-copy-id)
